@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://samuelalexsanche.github.io/remodelaciones-valencia/sitemap.xml
